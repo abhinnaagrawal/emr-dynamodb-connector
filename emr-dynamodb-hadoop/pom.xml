@@ -5,7 +5,7 @@
     <parent>
         <groupId>com.amazon.emr</groupId>
         <artifactId>emr-dynamodb-connector</artifactId>
-        <version>5.3.0</version>
+        <version>5.3.0-emr714-SNAPSHOT</version>
         <relativePath>../</relativePath>
     </parent>
 
@@ -63,11 +63,13 @@
         <dependency>
             <groupId>software.amazon.awssdk</groupId>
             <artifactId>dynamodb</artifactId>
+            <scope>provided</scope>
         </dependency>
 
         <dependency>
             <groupId>software.amazon.awssdk</groupId>
             <artifactId>apache-client</artifactId>
+            <scope>provided</scope>
         </dependency>
 
         <dependency>
